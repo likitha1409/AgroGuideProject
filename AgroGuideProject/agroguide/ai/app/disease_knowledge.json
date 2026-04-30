@@ -1,0 +1,182 @@
+{
+  "Apple___Apple_scab": {
+    "description": "Dark, velvety spots on leaves and fruits.",
+    "cause": "Fungus Venturia inaequalis.",
+    "solution": "Prune affected parts, use fungicides, plant resistant varieties."
+  },
+  "Apple___Black_rot": {
+    "description": "Dark circular lesions on fruit and leaves.",
+    "cause": "Fungus Botryosphaeria obtusa.",
+    "solution": "Remove infected fruits, prune branches, apply fungicides."
+  },
+  "Apple___Cedar_apple_rust": {
+    "description": "Orange or yellow spots on apple leaves.",
+    "cause": "Fungus Gymnosporangium juniperi-virginianae.",
+    "solution": "Remove nearby junipers, spray fungicides."
+  },
+  "Apple___healthy": {
+    "description": "Leaves and fruits look fresh and green.",
+    "cause": "No disease.",
+    "solution": "Maintain good orchard care."
+  },
+  "Blueberry___healthy": {
+    "description": "Blueberry plant is healthy with no visible infection.",
+    "cause": "No disease.",
+    "solution": "Maintain proper soil moisture and nutrients."
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "description": "White powdery growth on leaves and shoots.",
+    "cause": "Fungus Podosphaera clandestina.",
+    "solution": "Apply fungicides, prune infected parts."
+  },
+  "Cherry_(including_sour)___healthy": {
+    "description": "Cherry leaves and fruits look healthy.",
+    "cause": "No disease.",
+    "solution": "Good orchard care ensures health."
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "description": "Narrow gray or tan lesions on maize leaves.",
+    "cause": "Fungus Cercospora zeae-maydis.",
+    "solution": "Crop rotation, resistant hybrids, fungicides."
+  },
+  "Corn_(maize)___Common_rust_": {
+    "description": "Small reddish-brown pustules on leaves.",
+    "cause": "Fungus Puccinia sorghi.",
+    "solution": "Use resistant varieties, apply fungicides."
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "description": "Long, gray-green or tan lesions on leaves.",
+    "cause": "Fungus Exserohilum turcicum.",
+    "solution": "Use resistant hybrids, apply fungicides."
+  },
+  "Corn_(maize)___healthy": {
+    "description": "Maize leaves are green and healthy.",
+    "cause": "No disease.",
+    "solution": "Maintain balanced nutrition and irrigation."
+  },
+  "Grape___Black_rot": {
+    "description": "Dark spots on leaves, black shriveled fruits.",
+    "cause": "Fungus Guignardia bidwellii.",
+    "solution": "Remove infected grapes, use fungicides."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "description": "Tiger-striped leaves, dried berries.",
+    "cause": "Complex fungal infection (Phaeomoniella, Phaeoacremonium).",
+    "solution": "Prune infected vines, avoid stress, fungicides."
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "description": "Brown angular spots on grape leaves.",
+    "cause": "Fungus Pseudocercospora vitis.",
+    "solution": "Prune, destroy infected leaves, use fungicides."
+  },
+  "Grape___healthy": {
+    "description": "Healthy green leaves with no signs of disease.",
+    "cause": "No disease.",
+    "solution": "Maintain vineyard hygiene and monitoring."
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "description": "Yellowing of shoots, blotchy mottling of leaves.",
+    "cause": "Bacterium Candidatus Liberibacter spp. spread by psyllids.",
+    "solution": "Remove infected trees, control psyllids."
+  },
+  "Pepper__bell___Bacterial_spot": {
+    "description": "Dark, water-soaked spots on pepper leaves.",
+    "cause": "Bacterium Xanthomonas campestris.",
+    "solution": "Avoid overhead irrigation, copper sprays."
+  },
+  "Pepper__bell___healthy": {
+    "description": "Green, healthy pepper leaves with no infection.",
+    "cause": "No disease.",
+    "solution": "Maintain proper care."
+  },
+  "Potato___Early_blight": {
+    "description": "Dark concentric spots on lower leaves.",
+    "cause": "Fungus Alternaria solani.",
+    "solution": "Remove infected leaves, apply fungicides."
+  },
+  "Potato___Late_blight": {
+    "description": "Dark lesions on leaves and tubers.",
+    "cause": "Pathogen Phytophthora infestans.",
+    "solution": "Destroy infected plants, fungicide spray."
+  },
+  "Potato___healthy": {
+    "description": "Green potato leaves without disease.",
+    "cause": "No disease.",
+    "solution": "Maintain good crop management."
+  },
+  "Raspberry___healthy": {
+    "description": "Healthy raspberry leaves and shoots.",
+    "cause": "No disease.",
+    "solution": "Ensure proper watering and pest control."
+  },
+  "Soybean___healthy": {
+    "description": "Soybean plant looks healthy with no infection.",
+    "cause": "No disease.",
+    "solution": "Maintain soil fertility and pest monitoring."
+  },
+  "Squash___Powdery_mildew": {
+    "description": "White powdery coating on squash leaves.",
+    "cause": "Fungal pathogens like Podosphaera xanthii.",
+    "solution": "Apply fungicides, improve airflow."
+  },
+  "Strawberry___Leaf_scorch": {
+    "description": "Leaves with small purple spots that enlarge.",
+    "cause": "Fungus Diplocarpon earlianum.",
+    "solution": "Remove infected leaves, fungicide application."
+  },
+  "Strawberry___healthy": {
+    "description": "Healthy strawberry leaves and fruits.",
+    "cause": "No disease.",
+    "solution": "Maintain crop hygiene."
+  },
+  "Tomato_Bacterial_spot": {
+    "description": "Small dark spots on tomato leaves and fruit.",
+    "cause": "Bacterium Xanthomonas campestris.",
+    "solution": "Use copper sprays, avoid overhead irrigation."
+  },
+  "Tomato_Early_blight": {
+    "description": "Dark spots with concentric rings on older leaves.",
+    "cause": "Fungus Alternaria solani.",
+    "solution": "Remove infected leaves, fungicide application."
+  },
+  "Tomato_Late_blight": {
+    "description": "Water-soaked lesions with white mold under leaves.",
+    "cause": "Pathogen Phytophthora infestans.",
+    "solution": "Destroy plants, copper fungicides."
+  },
+  "Tomato_Leaf_Mold": {
+    "description": "Yellow spots on leaves with olive-green mold below.",
+    "cause": "Fungus Passalora fulva.",
+    "solution": "Improve airflow, fungicides."
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "description": "Circular spots with dark borders on lower leaves.",
+    "cause": "Fungus Septoria lycopersici.",
+    "solution": "Remove debris, rotate crops, fungicides."
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "description": "Small yellow dots, fine webbing on leaves.",
+    "cause": "Spider mites sucking sap.",
+    "solution": "Use miticides or neem oil."
+  },
+  "Tomato__Target_Spot": {
+    "description": "Brown concentric spots on tomato leaves.",
+    "cause": "Fungus Corynespora cassiicola.",
+    "solution": "Apply fungicides, avoid overhead irrigation."
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "description": "Upward curling of leaves, stunted growth.",
+    "cause": "Virus spread by whiteflies.",
+    "solution": "Control whiteflies, resistant varieties."
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "description": "Mosaic mottling on tomato leaves.",
+    "cause": "Tomato mosaic virus.",
+    "solution": "Remove infected plants, sanitize tools."
+  },
+  "Tomato_healthy": {
+    "description": "Tomato plant looks healthy.",
+    "cause": "No disease.",
+    "solution": "Maintain good practices."
+  }
+}

@@ -1,0 +1,98 @@
+// src/utils/api.js - API Configuration and Services
+import axios from 'axios';
+
+// Base URL for your Django backend
+const BASE_URL = 'http://localhost:8000';
+
+// Create axios instance with default configuration
+const api = axios.create({
+  baseURL: BASE_URL,
+  headers: {
+    'Content-Type': 'application/json',
+  },
+});
+
+// Add token to requests if available
+api.interceptors.request.use((config) => {
+  const token = localStorage.getItem('authToken');
+  if (token) {
+    config.headers.Authorization = `Token ${token}`;
+  }
+  return config;
+});
+
+// Handle token expiration
+api.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    if (error.response?.status === 401) {
+      localStorage.removeItem('authToken');
+      localStorage.removeItem('userRole');
+      window.location.href = '/login';
+    }
+    return Promise.reject(error);
+  }
+);
+
+// Authentication Services
+export const authAPI = {
+  register: (userData) => api.post('/api/register/', userData),
+  login: (credentials) => api.post('/api/login/', credentials),
+  logout: () => api.post('/api/logout/'),
+};
+
+// Land Rental Services
+export const landAPI = {
+  getLands: () => api.get('/api/lands/'),
+  getLandDetails: (id) => api.get(`/api/lands/${id}/`),
+  createRentalRequest: (data) => api.post('/api/requests/create/', data),
+  getMyLandRequests: () => api.get('/api/my-land-requests/'),
+  getMySentRequests: () => api.get('/api/my-sent-land-requests/'),
+  updateRequestStatus: (id, status) => api.patch(`/api/requests/${id}/update-status/`, { status }),
+};
+
+// Machine Rental Services
+export const machineAPI = {
+  getMachines: () => api.get('/api/machines/'),
+  createMachineRequest: (data) => api.post('/api/machine-requests/create/', data),
+  getMyMachineRequests: () => api.get('/api/my-machine-requests/'),
+  getMySentMachineRequests: () => api.get('/api/my-sent-machine-requests/'),
+  updateMachineRequestStatus: (id, status) => api.patch(`/api/machine-requests/${id}/update-status/`, { status }),
+};
+
+// Marketplace Services (Seeds & Pesticides)
+export const marketplaceAPI = {
+  getProducts: () => api.get('/api/products/'),
+  getMyProducts: () => api.get('/api/my-products/'),
+  createProduct: (data) => api.post('/api/my-products/', data),
+  createOrder: (data) => api.post('/api/orders/create/', data),
+  getMySales: () => api.get('/api/my-sales/'),
+  getMyOrders: () => api.get('/api/my-orders/'),
+  updateOrderStatus: (id, status) => api.patch(`/api/orders/${id}/update-status/`, { status }),
+};
+
+// Crop Selling Services
+export const cropAPI = {
+  getMyCrops: () => api.get('/api/my-crops/'),
+  createCrop: (data) => api.post('/api/my-crops/', data),
+  getAllCrops: () => api.get('/api/crops/'),
+  createPurchaseRequest: (data) => api.post('/api/purchase-requests/create/', data),
+  getMyCropSales: () => api.get('/api/my-crop-sales/'),
+  getMyPurchaseRequests: () => api.get('/api/my-purchase-requests/'),
+  updatePurchaseRequestStatus: (id, status) => api.patch(`/api/purchase-requests/${id}/update-status/`, { status }),
+};
+
+// AI Services
+export const aiAPI = {
+  diagnosePlant: (formData) => api.post('/api/diagnose/', formData, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  }),
+  getCropGuide: (data) => api.post('/api/crop-guide/', data, {
+    responseType: 'blob' // For PDF download
+  }),
+  uploadDiseaseImage: (formData) => api.post('/predict/', formData, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  }),
+};
+
+export default api;
